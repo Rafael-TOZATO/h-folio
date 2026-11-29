@@ -1,8 +1,8 @@
 <div align="center">
-  <img src="banner-qualidade-industrial-4-0.gif" alt="Rafael Tozato - Engenharia de Software, Qualidade Industrial 4.0 e IA" width="100%">
+  <img src="banner-qualidade-industrial-4-0.gif" alt="Rafael Tozato - Engenharia de Software, Qualidade Industrial 4.0 e IA" title="Rafael Tozato - Engenharia de Software, Qualidade Industrial 4.0 e IA" width="100%">
   
   <br><br>
-
+  
   <h1>🚀 Rafael Tozato | Portfólio Profissional</h1>
   <p><b>Engenharia 4.0, Automação, Dados, BI e IA</b></p>
   <p>Hub central de projetos e soluções focados em transformar dados, processos e código em impacto real.</p>
