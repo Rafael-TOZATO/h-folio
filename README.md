@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="Rafael-tozato-portfolio-engenharia-4-0-banner.gif" alt="Rafael Tozato | Portfólio 4.0 — Engenharia 4.0, Automação, Dados, BI e IA" title="Rafael Tozato | Portfólio 4.0" width="100%">
+  <img src="rafael-tozato-portfolio-engenharia-4-0-banner.gif" alt="Rafael Tozato | Portfólio 4.0 — Engenharia 4.0, Automação, Dados, BI e IA" title="Rafael Tozato | Portfólio 4.0" width="100%">
 
   <br><br>
 
