@@ -1,20 +1,16 @@
 <div align="center">
   <img src="rafael-tozato-portfolio-engenharia-4-0-banner.gif" alt="Rafael Tozato | Portfólio 4.0 — Engenharia 4.0, Automação, Dados, BI e IA" title="Rafael Tozato | Portfólio 4.0" width="100%">
 
-  <br><br>
-
   <h1>🚀 Rafael Tozato | Portfólio Profissional</h1>
   <p><b>Engenharia 4.0, Automação, Dados, BI e IA</b></p>
   <p>Hub central de projetos e soluções focados em transformar dados, processos e código em impacto real.</p>
 
   <p>
-    <img src="https://img.shields.io/badge/Qualidade-ISO%209001-0052CC?style=for-the-badge&logo=checkmarx&logoColor=white" alt="ISO 9001">
-    <img src="https://img.shields.io/badge/Governan%C3%A7a-Ind%C3%BAstria%204.0-FF6B00?style=for-the-badge&logo=databricks&logoColor=white" alt="Indústria 4.0">
-    <img src="https://img.shields.io/badge/Lean%20Six%20Sigma-Green%20Belt-00875A?style=for-the-badge" alt="Green Belt">
-    <img src="https://img.shields.io/badge/Python-IA%20%26%20Dados-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-    <img src="https://img.shields.io/badge/Power%20BI-Analytics-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI">
-    <img src="https://img.shields.io/badge/TypeScript-Web%20%26%20Apps-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
     <img src="https://img.shields.io/badge/React%20%2F%20Next.js-Frontend-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React e Next.js">
+    <img src="https://img.shields.io/badge/TypeScript-Web%20%26%20Apps-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+    <img src="https://img.shields.io/badge/Python-Dados%20%26%20IA-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+    <img src="https://img.shields.io/badge/Power%20BI-Analytics-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI">
+    <img src="https://img.shields.io/github/actions/workflow/status/Rafael-TOZATO/h-folio/codeql.yml?branch=principal&label=Seguran%C3%A7a%20%2F%20CodeQL&style=for-the-badge&logo=github&logoColor=white" alt="Segurança / CodeQL">
   </p>
 </div>
 
