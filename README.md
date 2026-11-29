@@ -1,40 +1,22 @@
 <div align="center">
   <img src="Rafael-tozato-portfolio-engenharia-4-0-banner.gif" alt="Rafael Tozato | Portfólio 4.0 — Engenharia 4.0, Automação, Dados, BI e IA" title="Rafael Tozato | Portfólio 4.0" width="100%">
-  
+
   <br><br>
 
-</div>
-  
-  <br><br>
-  
   <h1>🚀 Rafael Tozato | Portfólio Profissional</h1>
   <p><b>Engenharia 4.0, Automação, Dados, BI e IA</b></p>
   <p>Hub central de projetos e soluções focados em transformar dados, processos e código em impacto real.</p>
 
   <p>
-    <img src="https://img.shields.io/badge/Qualidade-ISO%209001-0052CC?style=flat-square&logo=checkmarx&logoColor=white" alt="ISO 9001">
-    <img src="https://img.shields.io/badge/Governan%C3%A7a-Ind%C3%BAstria%204.0-FF6B00?style=flat-square&logo=databricks&logoColor=white" alt="Indústria 4.0">
-    <img src="https://img.shields.io/badge/Lean%20Six%20Sigma-Green%20Belt-00875A?style=flat-square" alt="Green Belt">
-    <img src="https://img.shields.io/badge/Python-IA%20%26%20Dados-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-    <img src="https://img.shields.io/badge/Power%20BI-Analytics-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI">
-    <img src="https://img.shields.io/badge/TypeScript-Web%20%26%20Apps-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-    <img src="https://img.shields.io/badge/React%20%2F%20Next.js-Frontend-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React e Next.js">
+    <img src="https://img.shields.io/badge/Qualidade-ISO%209001-0052CC?style=for-the-badge&logo=checkmarx&logoColor=white" alt="ISO 9001">
+    <img src="https://img.shields.io/badge/Governan%C3%A7a-Ind%C3%BAstria%204.0-FF6B00?style=for-the-badge&logo=databricks&logoColor=white" alt="Indústria 4.0">
+    <img src="https://img.shields.io/badge/Lean%20Six%20Sigma-Green%20Belt-00875A?style=for-the-badge" alt="Green Belt">
+    <img src="https://img.shields.io/badge/Python-IA%20%26%20Dados-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+    <img src="https://img.shields.io/badge/Power%20BI-Analytics-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI">
+    <img src="https://img.shields.io/badge/TypeScript-Web%20%26%20Apps-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+    <img src="https://img.shields.io/badge/React%20%2F%20Next.js-Frontend-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React e Next.js">
   </p>
 </div>
-
-<br>
-
-## 📄 Retrospectiva Profissional & Trajetória
-<div align="center">
-  <h3>"Da Bancada à Engenharia 4.0"</h3>
-  <p>Confira o material em PDF com a trajetória completa, marcos de carreira, governança e ecossistema técnico.</p>
-
-  <a href="Carrossel_Retrospectiva_GitHub_Rafael_Tozato.pdf" target="_blank">
-    <img src="https://img.shields.io/badge/Acessar_PDF-Retrospectiva_Profissional-007ACC?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Ver PDF Retrospectiva">
-  </a>
-</div>
-
-<br>
 
 ## 🛠️ Stack Tecnológica & Ecossistema
 <div align="center">
