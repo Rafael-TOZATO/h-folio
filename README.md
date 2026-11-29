@@ -4,25 +4,17 @@
   <br><br>
 
   <h1>🚀 Rafael Tozato | Portfólio Profissional</h1>
-  <p><b>Engenheiro de Software & Especialista em Engenharia 4.0, Automação, BI e IA</b></p>
-  <p>Hub central e ecossistema de aplicações focados em transformar código e inteligência em soluções de alto impacto.</p>
+  <p><b>Engenharia 4.0, Automação, Dados, BI e IA</b></p>
+  <p>Hub central de projetos e soluções focados em transformar dados, processos e código em impacto real.</p>
 
-  <!-- CORE: GOVERNANÇA, QUALIDADE & SEGURANÇA -->
   <p>
-    <img src="https://img.shields.io/badge/QUALIDADE-ISO_9001-0052CC?style=for-the-badge&logo=checkmarx&logoColor=white" alt="ISO 9001">
-    <img src="https://img.shields.io/badge/GOVERNANÇA-INDÚSTRIA_4.0-FF6B00?style=for-the-badge&logo=databricks&logoColor=white" alt="Indústria 4.0">
-    <img src="https://img.shields.io/badge/LEAN_SIX_SIGMA-GREEN_BELT-00875A?style=for-the-badge" alt="Green Belt">
-    <img src="https://img.shields.io/badge/DEVSECOPS-CI%2FCD_%26_CODEQL-181717?style=for-the-badge&logo=githubactions&logoColor=white" alt="CI/CD & CodeQL">
-  </p>
-
-  <!-- STACK PRINCIPAL -->
-  <p>
-    <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-    <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
-    <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" alt="Next.js">
-    <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-    <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI">
-    <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwind-css&logoColor=white" alt="Tailwind CSS">
+    <img src="https://img.shields.io/badge/Qualidade-ISO%209001-0052CC?style=flat-square&logo=checkmarx&logoColor=white" alt="ISO 9001">
+    <img src="https://img.shields.io/badge/Governan%C3%A7a-Ind%C3%BAstria%204.0-FF6B00?style=flat-square&logo=databricks&logoColor=white" alt="Indústria 4.0">
+    <img src="https://img.shields.io/badge/Lean%20Six%20Sigma-Green%20Belt-00875A?style=flat-square" alt="Green Belt">
+    <img src="https://img.shields.io/badge/Python-IA%20%26%20Dados-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+    <img src="https://img.shields.io/badge/Power%20BI-Analytics-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI">
+    <img src="https://img.shields.io/badge/TypeScript-Web%20%26%20Apps-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+    <img src="https://img.shields.io/badge/React%20%2F%20Next.js-Frontend-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React e Next.js">
   </p>
 </div>
 
