@@ -1,5 +1,9 @@
 <div align="center">
-  <img src="banner-qualidade-industrial-4-0.gif" alt="Rafael Tozato - Engenharia de Software, Qualidade Industrial 4.0 e IA" title="Rafael Tozato - Engenharia de Software, Qualidade Industrial 4.0 e IA" width="100%">
+  <img src="Rafael-tozato-portfolio-engenharia-4-0-banner.gif" alt="Rafael Tozato | Portfólio 4.0 — Engenharia 4.0, Automação, Dados, BI e IA" title="Rafael Tozato | Portfólio 4.0" width="100%">
+  
+  <br><br>
+
+</div>
   
   <br><br>
   
