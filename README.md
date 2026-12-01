@@ -17,6 +17,9 @@
     <a href="https://h-folio-l0.vercel.app/">
       <img src="https://img.shields.io/badge/Acessar%20Portf%C3%B3lio-H--Folio%20Web-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Acessar Portfólio H-Folio Web">
     </a>
+    <a href="Currículo_Executivo_Rafael_Ornelas_Tozato.pdf">
+      <img src="https://img.shields.io/badge/Curr%C3%ADculo-Executivo%20(PDF)-3178C6?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Currículo Executivo (PDF)">
+    </a>
   </p>
 </div>
 
@@ -67,4 +70,3 @@ Este repositório (`h-folio`) contém a aplicação principal e o portfólio web
 
 📬 **CONTACT**
 * **E-mail:**<br>ornelas.tozato@gmail.com
-* 
