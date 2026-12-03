@@ -30,19 +30,6 @@ Hub central de projetos, aplicações e entregas profissionais. A curadoria cone
 - **Recomendação com Neo4j:** modelagem de grafos e consultas Cypher. [Repositório](https://github.com/Rafael-TOZATO/recomendacao-musicas-neo4j)
 - **Geo Explorer:** aplicação web para exploração geográfica. [Repositório](https://github.com/Rafael-TOZATO/geo-explorer)
 
-## Perfis e acessos rápidos
-
-- **Hub profissional:** https://rafael-tozato-hub.vercel.app/
-- **Tozato AI Core:** https://tozato-ai-core.vercel.app/
-- **Currículo executivo:** https://github.com/Rafael-TOZATO/curriculo-profissional/blob/main/Curriculo_Rafael_Ornelas_Tozato_Executivo.pdf
-- **GitHub:** https://github.com/Rafael-TOZATO
-- **LinkedIn:** https://www.linkedin.com/in/rafaeltozato81
-- **Agensi.io:** https://www.agensi.io/creators/rafael-ornelas-tozato
-- **Medium:** https://medium.com/@ornelas.tozato
-- **DEV Community:** https://dev.to/rafaeltozato
-- **Microsoft Learn:** https://learn.microsoft.com/pt-br/users/rafaelornelastozato-2209
-- **E-mail:** ornelas.tozato@gmail.com
-
 ## Tecnologias e práticas
 
 Next.js · React · TypeScript · Python · Power BI · SQL · Neo4j · n8n · Kafka · Flink SQL · Ollama · GitHub Actions · Vercel.
@@ -51,3 +38,28 @@ O projeto prioriza rastreabilidade, documentação, qualidade de código, contro
 
 ---
 <p align="center"><strong>Rafael Ornelas Tozato</strong><br>Qualidade Industrial · Governança 4.0 · Engenharia de Software · Dados · IA aplicada</p>
+
+## 📬 CONTATOS E PERFIS
+
+💻 **PROJECTS & PORTFOLIOS**
+* **App Ecosystem / Dev Hub:**<br>https://tozato-ai-core.vercel.app
+* **Rafael Tozato | Hub Profissional:**<br>https://rafael-tozato-hub.vercel.app
+
+🧩 **AGENSI.IO**
+* **Creator:**<br>https://www.agensi.io/creators/rafael-ornelas-tozato
+
+🐙 **CODES & REPOSITORIES**
+* **GitHub:**<br>https://github.com/Rafael-TOZATO
+
+✍️ **ARTICLES & PUBLICATIONS**
+* **Medium:**<br>https://medium.com/@ornelas.tozato
+* **DEV Community:**<br>https://dev.to/rafaeltozato
+
+🪟 **MICROSOFT LEARN**
+* **Perfil:**<br>https://learn.microsoft.com/pt-br/users/rafaelornelastozato-2209
+
+💼 **LINKEDIN**
+* **Perfil Profissional:**<br>https://www.linkedin.com/in/rafaeltozato81
+
+📬 **CONTACT**
+* **E-mail:**<br>ornelas.tozato@gmail.com
