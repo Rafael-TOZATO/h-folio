@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://rafael-tozato-hub.vercel.app/"><img src="https://img.shields.io/badge/Acessar%20Hub-Rafael%20Tozato-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Acessar hub profissional"></a>
-  <a href="https://github.com/Rafael-TOZATO/curriculo-profissional/blob/main/Curriculo_Rafael_Ornelas_Tozato_Executivo.pdf"><img src="https://img.shields.io/badge/Curr%C3%ADculo-Executivo%20PDF-1E6B3A?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Currículo executivo em PDF"></a>
+  <a href="https://github.com/Rafael-TOZATO/curriculo-profissional/blob/main/Currículo_Executivo_Rafael_Ornelas_Tozato.pdf"><img src="https://img.shields.io/badge/Curr%C3%ADculo-Executivo%20PDF-1E6B3A?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Currículo executivo em PDF"></a>
 </p>
 
 ## Visão geral
