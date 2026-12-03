@@ -1,4 +1,3 @@
-div align="center">
   <img src="1796274387476.gif" alt="Rafael Tozato | Portfólio 4.0 — Engenharia 4.0, Automação, Dados, BI e IA" title="Rafael Tozato | Portfólio 4.0" width="100%">
 
   <h1>🚀 Rafael Tozato | Portfólio Profissional</h1>
