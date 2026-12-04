@@ -6,8 +6,16 @@
 <p align="center"><strong>Garantia da Qualidade · Qualidade Industrial 4.0 · Governança 4.0 · Engenharia de Software · Dados · IA aplicada</strong></p>
 
 <p align="center">
-  <a href="https://rafael-tozato-hub.vercel.app/"><img src="https://img.shields.io/badge/Acessar%20Hub-Rafael%20Tozato-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Acessar hub profissional"></a>
-  <a href="https://github.com/Rafael-TOZATO/curriculo-profissional/blob/main/Currículo_Executivo_Rafael_Ornelas_Tozato.pdf"><img src="https://img.shields.io/badge/Curr%C3%ADculo-Executivo%20PDF-1E6B3A?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Currículo executivo em PDF"></a>
+  <img src="https://img.shields.io/badge/ISO%209001-Qualidade-0EA5E9?style=flat-square&labelColor=F8FAFC" alt="ISO 9001">
+  <img src="https://img.shields.io/badge/Lean%20Six%20Sigma-Green%20Belt-10B981?style=flat-square&labelColor=F8FAFC" alt="Lean Six Sigma Green Belt">
+  <img src="https://img.shields.io/badge/Governan%C3%A7a%204.0-Ind%C3%BAstria-F59E0B?style=flat-square&labelColor=F8FAFC" alt="Governança Indústria 4.0">
+  <img src="https://img.shields.io/badge/AI%20Agents%20%26%20MCP-IA%20Aplicada-8B5CF6?style=flat-square&labelColor=F8FAFC" alt="AI Agents & MCP">
+  <img src="https://img.shields.io/badge/Stack-Python%20%C2%B7%20Power%20BI%20%C2%B7%20Neo4j-3B82F6?style=flat-square&labelColor=F8FAFC" alt="Python, Power BI e Neo4j">
+</p>
+
+<p align="center">
+  <a href="https://rafael-tozato-hub.vercel.app/"><img src="https://img.shields.io/badge/Acessar-Professional%20Technical%20Hub-0284C7?style=for-the-badge&labelColor=E0F2FE&logo=vercel&logoColor=0284C7" alt="Acessar hub profissional"></a>
+  <a href="https://github.com/Rafael-TOZATO/curriculo-profissional/blob/main/Curr%C3%ADculo_Executivo_Rafael_Ornelas_Tozato%20(1).pdf"><img src="https://img.shields.io/badge/Curr%C3%ADculo-Executivo%20PDF-059669?style=for-the-badge&labelColor=D1FAE5&logo=adobeacrobatreader&logoColor=059669" alt="Currículo executivo em PDF"></a>
 </p>
 
 ## Visão geral
@@ -24,42 +32,4 @@ Hub central de projetos, aplicações e entregas profissionais. A curadoria cone
 - **Cobranças Inteligentes:** workflow n8n com Google Sheets, regras de elegibilidade, Gmail e atualização de status. [Repositório](https://github.com/Rafael-TOZATO/n8n-cobrancas-inteligentes)
 - **Dashboard Analítico Financeiro:** painel executivo para indicadores financeiros. [Repositório](https://github.com/Rafael-TOZATO/dashboard-analitico-financeiro-dio)
 - **ATS Resume Generator:** aplicação web para análise e otimização de currículos para sistemas ATS. [Repositório](https://github.com/Rafael-TOZATO/ats-resume-generator-dio)
-- **Análise de Vendas & Financials:** relatório gerencial com indicadores de desempenho comercial. [Repositório](https://github.com/Rafael-TOZATO/analise-de-vendas-financials-power-bi)
-- **Financial Sample · Star Schema:** modelagem dimensional, Power Query e calendário DAX. [Repositório](https://github.com/Rafael-TOZATO/projeto-financial-sample-powerbi)
-- **Design Patterns · Java & Spring:** padrões GoF e laboratórios de engenharia de software. [Repositório](https://github.com/Rafael-TOZATO/lab-padroes-projeto-java-spring)
-- **Recomendação com Neo4j:** modelagem de grafos e consultas Cypher. [Repositório](https://github.com/Rafael-TOZATO/recomendacao-musicas-neo4j)
-- **Geo Explorer:** aplicação web para exploração geográfica. [Repositório](https://github.com/Rafael-TOZATO/geo-explorer)
-
-## Tecnologias e práticas
-
-Next.js · React · TypeScript · Python · Power BI · SQL · Neo4j · n8n · Kafka · Flink SQL · Ollama · GitHub Actions · Vercel.
-
-O projeto prioriza rastreabilidade, documentação, qualidade de código, controles de segurança, acessibilidade, responsividade e respeito a `prefers-reduced-motion`.
-
----
-<p align="center"><strong>Rafael Ornelas Tozato</strong><br>Qualidade Industrial · Governança 4.0 · Engenharia de Software · Dados · IA aplicada</p>
-
-## 📬 CONTATOS E PERFIS
-
-💻 **PROJECTS & PORTFOLIOS**
-* **App Ecosystem / Dev Hub:**<br>https://tozato-ai-core.vercel.app
-* **Rafael Tozato | Hub Profissional:**<br>https://rafael-tozato-hub.vercel.app
-
-🧩 **AGENSI.IO**
-* **Creator:**<br>https://www.agensi.io/creators/rafael-ornelas-tozato
-
-🐙 **CODES & REPOSITORIES**
-* **GitHub:**<br>https://github.com/Rafael-TOZATO
-
-✍️ **ARTICLES & PUBLICATIONS**
-* **Medium:**<br>https://medium.com/@ornelas.tozato
-* **DEV Community:**<br>https://dev.to/rafaeltozato
-
-🪟 **MICROSOFT LEARN**
-* **Perfil:**<br>https://learn.microsoft.com/pt-br/users/rafaelornelastozato-2209
-
-💼 **LINKEDIN**
-* **Perfil Profissional:**<br>https://www.linkedin.com/in/rafaeltozato81
-
-📬 **CONTACT**
-* **E-mail:**<br>ornelas.tozato@gmail.com
+- **Análise de Vendas & Financials:** relatório gerencial com indicadores de desempenho comercial. [Repositório](
