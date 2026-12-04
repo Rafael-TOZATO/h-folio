@@ -1,9 +1,12 @@
 <p align="center">
-  <img src="1796274387476.gif" alt="Rafael Tozato — Hub Profissional de Qualidade 4.0, Governança, Engenharia de Software, Dados e IA" width="100%">
+  <img src="Banner_Hub.gif" alt="Rafael Tozato — Hub Profissional de Qualidade 4.0, Governança, Engenharia de Software, Dados e IA" width="100%">
 </p>
 
 <h1 align="center">Rafael Tozato | Hub Profissional</h1>
-<p align="center"><strong>Garantia da Qualidade · Qualidade Industrial 4.0 · Governança 4.0 · Engenharia de Software · Dados · IA aplicada</strong></p>
+
+<p align="center">
+  <strong>Garantia da Qualidade · Qualidade Industrial 4.0 · Governança 4.0 · Engenharia de Software · Dados · IA aplicada</strong>
+</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/ISO%209001-Qualidade-0EA5E9?style=flat-square&labelColor=F8FAFC" alt="ISO 9001">
@@ -14,8 +17,12 @@
 </p>
 
 <p align="center">
-  <a href="https://rafael-tozato-hub.vercel.app/"><img src="https://img.shields.io/badge/Acessar-Professional%20Technical%20Hub-0284C7?style=for-the-badge&labelColor=E0F2FE&logo=vercel&logoColor=0284C7" alt="Acessar hub profissional"></a>
-  <a href="https://github.com/Rafael-TOZATO/curriculo-profissional/blob/main/Curr%C3%ADculo_Executivo_Rafael_Ornelas_Tozato%20(1).pdf"><img src="https://img.shields.io/badge/Curr%C3%ADculo-Executivo%20PDF-059669?style=for-the-badge&labelColor=D1FAE5&logo=adobeacrobatreader&logoColor=059669" alt="Currículo executivo em PDF"></a>
+  <a href="https://rafael-tozato-hub.vercel.app/">
+    <img src="https://img.shields.io/badge/Acessar-Professional%20Technical%20Hub-0284C7?style=for-the-badge&labelColor=E0F2FE&logo=vercel&logoColor=0284C7" alt="Acessar hub profissional">
+  </a>
+  <a href="https://github.com/Rafael-TOZATO/curriculo-profissional/blob/main/Curr%C3%ADculo_Executivo_Rafael_Ornelas_Tozato%20(1).pdf">
+    <img src="https://img.shields.io/badge/Curr%C3%ADculo-Executivo%20PDF-059669?style=for-the-badge&labelColor=D1FAE5&logo=adobeacrobatreader&logoColor=059669" alt="Currículo executivo em PDF">
+  </a>
 </p>
 
 ## Visão geral
@@ -32,4 +39,4 @@ Hub central de projetos, aplicações e entregas profissionais. A curadoria cone
 - **Cobranças Inteligentes:** workflow n8n com Google Sheets, regras de elegibilidade, Gmail e atualização de status. [Repositório](https://github.com/Rafael-TOZATO/n8n-cobrancas-inteligentes)
 - **Dashboard Analítico Financeiro:** painel executivo para indicadores financeiros. [Repositório](https://github.com/Rafael-TOZATO/dashboard-analitico-financeiro-dio)
 - **ATS Resume Generator:** aplicação web para análise e otimização de currículos para sistemas ATS. [Repositório](https://github.com/Rafael-TOZATO/ats-resume-generator-dio)
-- **Análise de Vendas & Financials:** relatório gerencial com indicadores de desempenho comercial. [Repositório](
+- **Análise de Vendas & Financials:** relatório gerencial com indicadores de desempenho comercial.
