@@ -1,18 +1,18 @@
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Professional Technical Hub',
-  description: 'Hub central e ecossistema web de aplicações de Rafael Ornelas Tozato.',
+  title: 'Professional Technical Hub | Rafael Tozato',
+  description: 'Hub profissional de Rafael Ornelas Tozato com projetos em engenharia, qualidade, dados e inteligência artificial.',
   metadataBase: new URL('https://rafael-tozato-hub.vercel.app'),
   openGraph: {
-    title: 'Professional Technical Hub',
-    description: 'Hub central e ecossistema web de aplicações de Rafael Ornelas Tozato.',
+    title: 'Professional Technical Hub | Rafael Tozato',
+    description: 'Hub profissional de Rafael Ornelas Tozato com projetos em engenharia, qualidade, dados e inteligência artificial.',
     url: 'https://rafael-tozato-hub.vercel.app',
     images: [
       {
         url: '/Banner_Hub.gif',
-        width: 1200,
-        height: 630,
+        width: 640,
+        height: 360,
         alt: 'Professional Technical Hub - Engenharia de Software, Governança, BI e IA',
       },
     ],
@@ -21,8 +21,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Professional Technical Hub',
-    description: 'Hub central e ecossistema web de aplicações de Rafael Ornelas Tozato.',
+    title: 'Professional Technical Hub | Rafael Tozato',
+    description: 'Hub profissional de Rafael Ornelas Tozato com projetos em engenharia, qualidade, dados e inteligência artificial.',
     images: ['/Banner_Hub.gif'],
   },
 }

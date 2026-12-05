@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Banner_Hub.gif" alt="Rafael Tozato — Hub Profissional de Qualidade 4.0, Governança, Engenharia de Software, Dados e IA" width="100%">
+  <img src="public/Banner_Hub.gif" alt="Rafael Tozato — Hub Profissional de Qualidade 4.0, Governança, Engenharia de Software, Dados e IA" width="100%">
 </p>
 
 <h1 align="center">Rafael Tozato | Hub Profissional</h1>
