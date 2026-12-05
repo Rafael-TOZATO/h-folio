@@ -1,39 +1,91 @@
-import type { Metadata } from 'next'
-import { SpeedInsights } from '@vercel/speed-insights/next'
+import { Analytics } from '@vercel/analytics/react'
+import type { Metadata, Viewport } from 'next'
+import './globals.css'
+
+const siteUrl = 'https://rafael-tozato-hub.vercel.app'
 
 export const metadata: Metadata = {
-  title: 'Professional Technical Hub | Rafael Tozato',
-  description: 'Hub profissional de Rafael Ornelas Tozato com projetos em engenharia, qualidade, dados e inteligência artificial.',
-  metadataBase: new URL('https://rafael-tozato-hub.vercel.app'),
+  metadataBase: new URL(siteUrl),
+  title: {
+    default: 'Rafael Tozato | Hub Profissional',
+    template: '%s | Rafael Tozato',
+  },
+  applicationName: 'Rafael Tozato | Hub Profissional',
+  description:
+    'Hub profissional de Rafael Ornelas Tozato: Garantia da Qualidade, Qualidade Industrial 4.0, Governança 4.0, Engenharia de Software, Dados, BI e Inteligência Artificial aplicada.',
+  keywords: [
+    'Rafael Tozato',
+    'Garantia da Qualidade',
+    'Qualidade Industrial 4.0',
+    'Governança 4.0',
+    'Engenharia de Software',
+    'Engenharia de Dados',
+    'Business Intelligence',
+    'Inteligência Artificial aplicada',
+    'Automação de processos',
+  ],
+  authors: [{ name: 'Rafael Ornelas Tozato' }],
+  creator: 'Rafael Ornelas Tozato',
+  publisher: 'Rafael Ornelas Tozato',
+  generator: 'Next.js',
+  manifest: '/manifest.json',
+  icons: {
+    icon: '/banner-portfolio-retrospectiva.png',
+  },
+  alternates: {
+    canonical: siteUrl,
+  },
   openGraph: {
-    title: 'Professional Technical Hub | Rafael Tozato',
-    description: 'Hub profissional de Rafael Ornelas Tozato com projetos em engenharia, qualidade, dados e inteligência artificial.',
-    url: 'https://rafael-tozato-hub.vercel.app',
+    type: 'website',
+    locale: 'pt_BR',
+    url: siteUrl,
+    siteName: 'Rafael Tozato | Hub Profissional',
+    title: 'Rafael Tozato | Hub Profissional',
+    description:
+      'Hub profissional de Qualidade Industrial 4.0, Garantia da Qualidade, Governança 4.0, Engenharia de Software, Dados, BI e IA aplicada.',
     images: [
       {
-        url: '/Banner_Hub.gif',
-        width: 640,
-        height: 360,
-        alt: 'Professional Technical Hub - Engenharia de Software, Governança, BI e IA',
+        url: 'https://rafael-tozato-hub.vercel.app/1796274387476.gif',
+        width: 1200,
+        height: 630,
+        type: 'image/gif',
+        alt: 'Rafael Tozato | Hub Profissional — Qualidade 4.0, Governança, Engenharia de Software, Dados e IA aplicada',
       },
     ],
-    locale: 'pt_BR',
-    type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Professional Technical Hub | Rafael Tozato',
-    description: 'Hub profissional de Rafael Ornelas Tozato com projetos em engenharia, qualidade, dados e inteligência artificial.',
-    images: ['/Banner_Hub.gif'],
+    title: 'Rafael Tozato | Hub Profissional',
+    description:
+      'Hub profissional de Qualidade 4.0, Governança, Engenharia de Software, Dados, BI e Inteligência Artificial aplicada.',
+    images: [
+      {
+        url: 'https://rafael-tozato-hub.vercel.app/1796274387476.gif',
+        width: 1200,
+        height: 630,
+        type: 'image/gif',
+        alt: 'Rafael Tozato | Hub Profissional — Qualidade 4.0, Governança, Engenharia de Software, Dados e IA aplicada',
+      },
+    ],
   },
+  robots: { index: true, follow: true },
 }
 
-export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+export const viewport: Viewport = {
+  colorScheme: 'dark',
+  themeColor: '#071114',
+}
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode
+}>) {
   return (
     <html lang="pt-BR">
-      <body>
+      <body className="antialiased">
         {children}
-        <SpeedInsights />
+        {process.env.NODE_ENV === 'production' && <Analytics />}
       </body>
     </html>
   )
