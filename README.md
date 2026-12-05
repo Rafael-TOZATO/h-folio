@@ -10,11 +10,6 @@
 
 ## Desenvolvimento local
 
-```bash
-pnpm install
-pnpm dev
-```
-
 Para validar a compilação de produção, execute `pnpm build`.
 
 <p align="center">
