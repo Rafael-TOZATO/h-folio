@@ -8,6 +8,15 @@
   <strong>Garantia da Qualidade · Qualidade Industrial 4.0 · Governança 4.0 · Engenharia de Software · Dados · IA aplicada</strong>
 </p>
 
+## Desenvolvimento local
+
+```bash
+pnpm install
+pnpm dev
+```
+
+Para validar a compilação de produção, execute `pnpm build`.
+
 <p align="center">
   <img src="https://img.shields.io/badge/ISO%209001-Qualidade-0EA5E9?style=flat-square&labelColor=F8FAFC" alt="ISO 9001">
   <img src="https://img.shields.io/badge/Lean%20Six%20Sigma-Green%20Belt-10B981?style=flat-square&labelColor=F8FAFC" alt="Lean Six Sigma Green Belt">
