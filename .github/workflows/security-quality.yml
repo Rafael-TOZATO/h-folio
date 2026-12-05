@@ -1,4 +1,4 @@
-Name: Static Asset Security & Quality Gate
+name: Next.js Build & Static Asset Security Quality Gate
 
 on:
   push:
@@ -47,5 +47,38 @@ jobs:
           set -euo pipefail
           test -s README.md
           test -s .github/dependabot.yml
-          grep -q '## Qualidade e Governança' README.md
-          echo "Repositório de artefatos estáticos: sem runtime npm, endpoints de API ou código-fonte executável para análise CodeQL."
+          test -s package.json
+          test -s pnpm-lock.yaml
+          test -s app/layout.tsx
+          test -s app/page.tsx
+          test -s public/Banner_Hub.gif
+          grep -q '## Desenvolvimento local' README.md
+          echo "Next.js App Router, deployment metadata, and static assets are present."
+
+  next-build:
+    name: Next.js production build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Install pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 12.3.4
+          run_install: false
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Build application
+        run: pnpm build
